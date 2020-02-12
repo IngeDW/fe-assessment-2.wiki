@@ -5,4 +5,4 @@
 
 ## Styleguide
 
-[[https://www.androidplanet.nl/wp-content/uploads/2016/07/tinder-social.jpg = 250x]]
+<img src="https://www.androidplanet.nl/wp-content/uploads/2016/07/tinder-social.jpg" width="48">
