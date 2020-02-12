@@ -16,4 +16,4 @@ Conclusie: Tinder gebruikt frisse kleuren met een roze/rode tint.
 <img src="https://www.gratis-datingsite.nl/account_data/10/images/ematching.jpg" height="200">
 <img src="https://cdn3.androidworld.nl/19a94fdd34/media/images/2015/12/16/Artikel_eMatching.png" height="200">
 
-Conclusie: E-matching gebruikt blauwe kleuren, wat niet snel geassocieerd wordt met liefde. Maar ze willen de doelgroep hoger opgeleiden aanspreken en blauw staat dan meer voor business en betrouwbaarheid. Het doel is dus om een serieuze relatie te zoeken.
+Conclusie: E-matching gebruikt blauwe kleuren, wat niet snel geassocieerd wordt met liefde. Maar ze willen de doelgroep hoger opgeleiden aanspreken en blauw staat dan meer voor business en betrouwbaarheid. Het doel is dus om een serieuze relatie te zoeken. De slogan "Durft u het aan.." klinkt wat beangstigend naar mijn idee.
