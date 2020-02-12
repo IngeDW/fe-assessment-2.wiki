@@ -24,3 +24,17 @@ Conclusie: E-matching gebruikt blauwe kleuren, wat niet snel geassocieerd wordt 
 <img src="https://handoff-cdn.appadvice.com/generated-app-plays/838136374/67572736-half-thumb/00001.jpg" height="200">
 
 Conclusie: Slogan: "Date people, not profiles" klinkt positief. De kleur blauw is niet zo serieus als E-matching en gaat meer naar de frisse kant van Tinder. Gebruikers kunnen ook evenementen bijwonen van The Inner Circle om naar mensen te ontmoeten. De doelgroep is jonge hoger opgeleiden in de Randstad.
+
+### Parship
+<img src="https://www.datingsite-hogeropgeleiden.nl/wp-content/uploads/2020/01/parship-website.jpg" height="200">
+<img src="https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/ea/1e/87/ea1e87c5-62e7-a504-0c11-ddef296a3aad/pr_source.jpg/300x0w.jpg" height="200">
+<img src="https://www.datingappkiezen.nl/wp-content/uploads/2019/09/parship.jpg" height="200">
+
+Conclusie: Bruin met rode kleurenpallet.
+
+### Happn
+<img src="https://www.globaldatinginsights.com/wp-content/uploads/2018/11/happn-maps.jpg" height="200">
+<img src="https://www.mobnews.fr/wp-content/uploads/2016/07/happn-brand-1.jpg" height="200">
+<img src="https://lh3.googleusercontent.com/Sv5ta-rLCVuVa2E-bpwuNwB4A5bp0turA2wVEJGn48n7ygdHLHeWyesdD-ZM0B7FzG_8=h900-rw" height="200">
+
+Conclusie: Vind mensen die je voorbij loopt. 
