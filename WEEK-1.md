@@ -1,21 +1,32 @@
 ## Benchmark onderzoek
 
 #### Tinder
-Swipe swipe, hands-on, quick, free
-Tinder is meer een soort vlees keuring. Jonge doelgroep. Zowel voor serieus als niet serieus.
+**Wat zegt de playstore:** Vind vrienden, dates, relaties en alles ertussenin. Tinder is makkelijk en leuk: swipe naar rechts als je iemand leuk vindt of naar links als je iemand wilt overslaan. Je hebt alleen een match als beide elkaar leuk vinden. Upgrade naar Tinder Plus om iemand een tweede kans te geven, ongelimiteerd te 'liken' en 1 boost per maand ontvangen om je profiel 30 minuten als eerste te laten weergeven in jouw omgeving en extra super likes om je van anderen te onderscheiden. Uitgebracht op 15 juli 2013.
 
 #### E-matching
-Usefulness, but not too playful, free + paid
-Dating voor hogeropgeleiden 
-Durft u het aan...
+**Wat zegt de playstore:** De datingservice voor hogeropgeleiden die een duurzame relatie zoekt. Handmatig gekeurde profielen. Veilig en vertrouwd. Alleen hoger opgeleide singles van minimaal 18 jaar die op zoek zijn naar een vaste relatie zijn welkom. Helpdesk is 7 dagen bereikbaar. Uitgebracht op 7 december 2015.
 
-#### Functies in de datingapps
-* Blokkeren van personen
-* Rapporteren van ongepast gedrag
-* Sommige mensen vinden het leuk om vragen te beantwoorden
+#### The Inner Circle
+**Wat zegt de playstore:** Ontmoet je match via de app of ontmoet singles op evenementen over de hele wereld. Elke registratie wordt gescreend. Wij focussen ons op de mensen achter het profiel.
+
+#### Parship
+**Wat zegt de playstore:** Vind de partner van uw dromen met de Parship test. U vind niet zomaar iemand maar u vind de juiste partner. Met Parship als partnerbemiddelaar vergroot u uw partnerzoekopties en vind u sneller niet zomaar iemand maar de juiste partner voor u. Als u bij Parship naar een partner zoekt, heeft u meer kans om sneller een partner voor het leven te vinden. Het matching-resultaat laat zien hoe goed u bij elkaar past. Uitgebracht op 4 februari 2013. 
+
+#### Lexa
+**Wat zegt de playstore:** Ontmoet serieuze singles die klaar zijn voor echte verhalen! Zoek, swipe en vind lokale singles op Lexa, de Nederlandse datingapp. Duizenden serieuze Nederlandse singles vertrouwen op Lexa om mensen te vinden met eigenschappen die zij belangrijk vinden. Begin meteen met daten en berichten sturen. Bezoek onze Lexa-events voor singles. Bekijk profielen op basis van jouw criteria. Uitgebracht op 22 december 2011.
+
+ 
+### Functies in de datingapps
+* Sommige mensen vinden het leuk om vragen te beantwoorden om betere matches te krijgen
 * Mensen prefereren mobiele apps over desktop daten
 * Maar 22% komt tot een serieuze date
 * This or That vragen in een chat met iemand
+* Is de doelgroep meer geïnteresseerd in het innerlijk(studie, interesses) of het uiterlijk?
+* Een account bevat 2 of meer foto's, naam, leeftijd, woonomgeving, werk/opleiding, interesses, wat zoek je in iemand?
+* Chatten met matches (praten, foto's delen, smileys sturen, geluidsfragmenten/video's/gif's, date afspreken)
+* Chat verwijderen
+* Blokkeren van personen
+* Rapporteren van ongepast gedrag 
 
 Bron: MeasuringU: The UX of Dating Websites & Apps. (z.d.). 
 Geraadpleegd op 12 februari 2020, van https://measuringu.com/dating-ux/
