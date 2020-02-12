@@ -41,7 +41,7 @@ Geraadpleegd op 12 februari 2020, van https://measuringu.com/dating-ux/
 <img src="https://tinder.com/static/tinder.png" height="200">
 <img src="https://static.nieuwsblad.be/Assets/Images_Upload/2016/10/13/5286c0d2-916f-11e6-a726-ad87eb8496e3_web_scale_0.1567398_0.1567398__.jpg?maxheight=460&maxwidth=638" height="200">
 
-Conclusie: Tinder gebruikt frisse kleuren met een roze/rode tint. 
+Conclusie: Tinder gebruikt frisse kleuren met een roze/rode tint. Dit spreekt een jonge doelgroep aan. De foto van een profiel staat centraal, waardoor het meer een soort vlees keuring is. Er staat kort wat informatie over de persoon, maar het doel is om gelijk naar links of rechts te swipen. Iconen hebben ieder een frisse unieke kleur. Vlakken hebben ronde hoeken voor een speels effect.
 
 #### E-matching
 <img src="https://www.gratis-datingsite.nl/account_data/10/images/ematching.jpg" height="200">
