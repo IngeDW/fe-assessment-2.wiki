@@ -1,7 +1,6 @@
-### Week 1
 
 ## Benchmark onderzoek
-
+text
 
 ## Styleguide
 
