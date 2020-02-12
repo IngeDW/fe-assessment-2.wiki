@@ -1,7 +1,16 @@
-
 ## Benchmark onderzoek
-text
 
+### Tinder
+Swipe swipe, hands-on, quick, free
+Tinder is meer een soort vlees keuring. Jonge doelgroep. Zowel voor serieus als niet serieus.
+
+### E-matching
+Usefulness, but not too playful, free + paid
+Dating voor hogeropgeleiden 
+Durft u het aan...
+
+
+***
 ## Styleguide
 
 ### Tinder
