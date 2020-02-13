@@ -30,6 +30,6 @@ Css zet labels boven de input. Denk aan proximity, consistentie.. (de gestalt pr
 <img src="https://cdn.freshdesignweb.com/wp-content/uploads/site/HTML5-Sign-Up-Form.jpg" weigth="200">
 
 ### JAVASCRIPT
-Verdeel formulier in stappen(progressive. Haal info op? Form validation
+Verdeel formulier in stappen(progressive disclosure). Form validation.
 
 <img src="https://images.template.net/wp-content/uploads/2016/03/13080636/Multi-Step-Signup-Form-With-CSS3-and-jQuery11.jpg" weigth="200">
