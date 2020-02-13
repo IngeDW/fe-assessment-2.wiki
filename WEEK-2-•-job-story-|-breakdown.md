@@ -1,6 +1,6 @@
 # Job Story
 
-Een profiel aanmaken
+## Een profiel aanmaken
 
 Wanneer ik op de datingsite ben en ik wil gaan daten, wil ik een profiel aanmaken, zodat ik actief kan zijn op de website.
 
