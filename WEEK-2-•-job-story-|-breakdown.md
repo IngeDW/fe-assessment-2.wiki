@@ -4,11 +4,20 @@
 
 Wanneer ik op de datingsite ben en ik wil gaan daten, wil ik een profiel aanmaken, zodat ik actief kan zijn op de website.
 
+Lila blue: #b0bef0
+
 ### Inhoud
+
+Fieldset 1
 * Naam
 * E-mail
 * Wachtwoord
+
+Fieldset 2
 * Gender (ja/nee/geen)
+* Ik zoek: man/vrouw/geen voorkeur
+
+Fieldset 3
 * Foto
 * Biografie
 * Interesses
