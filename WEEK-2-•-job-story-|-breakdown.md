@@ -4,7 +4,7 @@
 
 Wanneer ik als vrijgezel op de datingsite ben en iemand zoek om mee te daten, wil ik een profiel aanmaken, zodat ik actief kan zijn op de website en iemand kan gaan zoeken.
 
-Lila blue: #b0bef0
+
 
 ### Inhoud
 
