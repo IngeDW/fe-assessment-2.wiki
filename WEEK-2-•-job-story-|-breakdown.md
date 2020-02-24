@@ -34,6 +34,10 @@ Informatie en basisfunctionaliteit dient beschikbaar te zijn in alle browsers en
 
 Het ontwikkelen van een basisversie zonder toeters en bellen, die optioneel wordt verrijkt, komt ten goede aan de toegankelijkheid en de gebruiksvriendelijkheid van een website. Doordat deze basisversie is gebaseerd op 'gewone' HTML zijn websites die uitgaan van progressive enhancement doorgaans ook beter geoptimaliseerd voor zoekmachines.
 
+BRON: https://www.marketingtermen.nl/begrip/progressive-enhancement
+
+Oftwel, wanneer je begint met het maken van een app/site, dan begin je eerst met correcte html, daarna pas je de css toe en wanneer deze werken, ga je je richten op js en daarna de backend.
+
 ***
 
 # Breakdown
