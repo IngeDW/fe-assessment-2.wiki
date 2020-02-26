@@ -1,7 +1,6 @@
 # Wireframes en flow
 
 
-
 ***
 
 # Eloquent JavaScript
