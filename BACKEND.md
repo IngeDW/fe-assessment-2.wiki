@@ -75,4 +75,13 @@ text/html (type en subtype)\
 
 Static bestanden in een static map! (html,css,img)
 
+
+### Templating 
+
 Templating mengt html met data
+Syntax:
+<%= title %>
+
+EJS kan JavaScript gebruiken in HTML
+Syntax:
+<% JS %>
