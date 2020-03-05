@@ -12,7 +12,8 @@ Debouncing
 
 Hoelang heb je de toets niet ingedrukt in (200) miliseconden. Handig voor autocompleet. Is de gebruiker klaar met typen dan...
 
-```<textarea>Type something here...</textarea>
+```javascript
+<textarea>Type something here...</textarea>
 <script>
   let textarea = document.querySelector("textarea");
   let timeout;
@@ -20,7 +21,18 @@ Hoelang heb je de toets niet ingedrukt in (200) miliseconden. Handig voor autoco
     clearTimeout(timeout);
     timeout = setTimeout(() => console.log("Typed!"), 500);
   });
-</script>```
+</script>
+```
+
+***
+
+## Promises
+
+V  Resolved -> then (goed)
+
+X  Reject -> catch (error handeling)
 
 
-dd
+
+
+
