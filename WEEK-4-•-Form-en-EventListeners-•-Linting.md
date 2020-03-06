@@ -57,20 +57,20 @@ Standardizing your code is a great way to move the conversation to a more produc
 
 There are a vast number of linters out there. Depending on the programming language, there are even more than one linters for each job. For instance, for the Go programming language, there are ktlint and detekt. Both perform a similar job. The same happens to eslint, a linter designed for JavaScript. It works very similar to tslint or jshint.
 
-### Linters focused on Security
+#### Linters focused on Security
 
 *    Brakeman for Ruby
 *    Bandit for Python
 *    Node Security for JavaScript
 
-### Linters focused on the style guide and coding conventions
+#### Linters focused on the style guide and coding conventions
 
 *    CSSLint. SCSS Lint and Sass Lint for Cascading Style Sheet
 *    Gofmt for Go language
 *    Swiftlint for Switft
 *    rustfmt for Rust
 
-### Linters for Static Analysis
+#### Linters for Static Analysis
 
 *    pep8 for Python
 *    Phan for PHP
