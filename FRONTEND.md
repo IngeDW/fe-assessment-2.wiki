@@ -19,9 +19,26 @@ Oftwel, wanneer je begint met het maken van een app/site, dan begin je eerst met
 
 ## Hoisting
 
+Functies en variabelen zijn hoisted (letterlijk: "getakeld" of "omhoog gehesen") in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
+
+Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
+
+_Bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting_
+
+Hoisting gebeurd niet bij function expressions!! Dit is fijn omdat er dan geen chaos ontstaat.
+
+
 ## Closure
 
-## DOM
+## Browser (H13)
+
+Each document on the Web is named by a Uniform Resource Locator (URL), which looks something like this:
+![Schermafbeelding 2020-03-10 om 14 01 07](https://user-images.githubusercontent.com/58260360/76314754-aee5ae00-62d7-11ea-9816-a416ca56dcef.png)
+
+Hoe link je JS met HTML:
+`<script src="code/hello.js"></script>`
+
+## DOM (H14)
 
 Elke tag is een node in de DOM.
 Gebruik de DOM in JavaScript om html te manipuleren.
@@ -32,6 +49,10 @@ Gebruik de DOM in JavaScript om html te manipuleren.
 
 Get elements by tagname (not id)
 Get elements by tagname.span -> array
+
+In theory, you could move anywhere in the tree using just these parent and child links. But JavaScript also gives you access to a number of additional convenience links. The firstChild and lastChild properties point to the first and last child elements or have the value null for nodes without children. Similarly, previousSibling and nextSibling point to adjacent nodes, which are nodes with the same parent that appear immediately before or after the node itself. For a first child, previousSibling will be null, and for a last child, nextSibling will be null.
+
+There’s also the children property, which is like childNodes but contains only element (type 1) children, not other types of child nodes. This can be useful when you aren’t interested in text nodes
 
 ## Recursive function
 
