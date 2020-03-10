@@ -74,11 +74,36 @@ promise.then(function(result) {
 ##### Uitleg
 If promise was successful, a resolve will happen and the console will log Promise worked, otherwiseSomething broke. That state between resolve and reject where a response hasn’t been received is pending state. In short, there are 3 states to a promise:
 
-    pending: awaiting promise response
-    resolve : promise has successfully returned
-    reject: failure occurred
+ 1.  pending: awaiting promise response
+ 2.  resolve : promise has successfully returned
+ 3.  reject: failure occurred
 
+##### Ander voorbeeld
 
+```javascript
+const loadImage = url => {
+  return new Promise(function(resolve, reject) {
+
+    //Open a new XHR
+    var request = new XMLHttpRequest();
+    request.open('GET', url);
+
+    // When the request loads, check whether it was successful
+    request.onload = function() {
+      if (request.status === 200) {
+        // If successful, resolve the promise
+        resolve(request.response);
+      } else {
+        // Otherwise, reject the promise
+        reject(Error('An error occurred while loading image. error code:' + request.statusText));
+      }
+    };
+
+    request.send();
+  });
+
+};
+```
 
 _BRON:[1] https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Promise_
 _[2] https://codeburst.io/javascript-promises-explained-with-simple-real-life-analogies-dd6908092138_
