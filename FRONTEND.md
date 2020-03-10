@@ -32,7 +32,14 @@ Hoisting gebeurd niet bij function expressions!! Dit is fijn omdat er dan geen c
 
 ## Browser (H13)
 
-Each document on the Web is named by a Uniform Resource Locator (URL), which looks something like this:
+A network protocol describes a style of communication over a network. The Hypertext Transfer Protocol (HTTP) is a protocol for retrieving named resources (chunks of information, such as web pages or pictures).
+
+TCP (Transmission Control Protocol) is a standard that defines how to establish and maintain a network conversation through which application programs can exchange data. TCP works with the Internet Protocol (IP), which defines how computers send packets of data to each other.
+
+De server geeft aan naar welke poorten hij kan luisteren waardoor je kunt connecten met de client computer.
+
+To become part of the Web, all you need to do is connect a machine to the Internet and have it listen on port 80 with the HTTP protocol so that other computers can ask it for documents. Each document on the Web is named by a Uniform Resource Locator (URL):
+
 ![Schermafbeelding 2020-03-10 om 14 01 07](https://user-images.githubusercontent.com/58260360/76314754-aee5ae00-62d7-11ea-9816-a416ca56dcef.png)
 
 Hoe link je JS met HTML:
@@ -43,8 +50,6 @@ Hoe link je JS met HTML:
 Elke tag is een node in de DOM.
 Gebruik de DOM in JavaScript om html te manipuleren.
 
-![Schermafbeelding 2020-02-27 om 09 41 01](https://user-images.githubusercontent.com/58260360/75426589-4d235c80-5945-11ea-9553-0bd378963595.png)
-
 ![Schermafbeelding 2020-02-27 om 09 43 09](https://user-images.githubusercontent.com/58260360/75426765-9a073300-5945-11ea-9c6a-ec519c5bd9b5.png)
 
 Get elements by tagname (not id)
@@ -53,6 +58,26 @@ Get elements by tagname.span -> array
 In theory, you could move anywhere in the tree using just these parent and child links. But JavaScript also gives you access to a number of additional convenience links. The firstChild and lastChild properties point to the first and last child elements or have the value null for nodes without children. Similarly, previousSibling and nextSibling point to adjacent nodes, which are nodes with the same parent that appear immediately before or after the node itself. For a first child, previousSibling will be null, and for a last child, nextSibling will be null.
 
 There’s also the children property, which is like childNodes but contains only element (type 1) children, not other types of child nodes. This can be useful when you aren’t interested in text nodes
+
+When dealing with a nested data structure like this one, recursive functions are often useful. The following function scans a document for text nodes containing a given string and returns true when it has found one:
+
+```javascript
+function talksAbout(node, string) {
+  if (node.nodeType == Node.ELEMENT_NODE) {
+    for (let i = 0; i < node.childNodes.length; i++) {
+      if (talksAbout(node.childNodes[i], string)) {
+        return true;
+      }
+    }
+    return false;
+  } else if (node.nodeType == Node.TEXT_NODE) {
+    return node.nodeValue.indexOf(string) > -1;
+  }
+}
+
+console.log(talksAbout(document.body, "book"));
+// → true
+```
 
 ## Recursive function
 
