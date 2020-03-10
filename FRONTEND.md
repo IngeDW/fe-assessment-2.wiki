@@ -1,4 +1,4 @@
-### Progressive Enhancement
+## Progressive Enhancement
 
 Progressive enhancement is een principe binnen webontwikkeling dat er voor zorgt dat websites en webapplicaties die moderne technologieën gebruiken toch zullen werken in browsers waarin deze functies niet worden ondersteund.
 
@@ -13,15 +13,15 @@ _BRON: https://www.marketingtermen.nl/begrip/progressive-enhancement_
 Oftwel, wanneer je begint met het maken van een app/site, dan begin je eerst met correcte html, daarna pas je de css toe en wanneer deze werken, ga je je richten op js en daarna de backend.
 
 
-### Scope 
+## Scope 
 
-### Context 
+## Context 
 
-### Hoisting
+## Hoisting
 
-### Closure
+## Closure
 
-### DOM
+## DOM
 
 Elke tag is een node in de DOM.
 Gebruik de DOM in JavaScript om html te manipuleren.
@@ -33,7 +33,8 @@ Gebruik de DOM in JavaScript om html te manipuleren.
 Get elements by tagname (not id)
 Get elements by tagname.span -> array
 
-### Recursive function
+## Recursive function
+
 Het herhaalt zichzelf (een call naar zichzelf), dus die functie heeft sowieso een loop.
 Het moet een end state (condition) hebben.
 
@@ -56,4 +57,28 @@ Als er geen childerens meer zijn dan moet de loop stoppen. Daar zit namelijk nik
 recur(null, 0)
 
 ```
+## Promises
 
+De Promise interface stelt een proxy voor een waarde voor die niet noodzakelijk gekend is op het ogenblik wanneer de promise (belofte) is gecreëerd. Het laat toe om handlers te associëren met het eventuele succes of falen van een asynchrone actie. Dit laat asynchrone methoden toe om waarden terug te geven zoals synchrone methoden: in plaats van de uiteindelijke waarde geeft een asynchrone methode een promise (belofte) terug die in de toekomst een waarde zal hebben.
+
+![promises](https://user-images.githubusercontent.com/58260360/76312619-b86d1700-62d3-11ea-90e8-92c4e2429f27.png)
+
+##### Voorbeeld
+``` javascript
+promise.then(function(result) {
+  console.log("Promise worked");
+}, function(err) {
+  console.log("Something broke");
+});
+```
+##### Uitleg
+If promise was successful, a resolve will happen and the console will log Promise worked, otherwiseSomething broke. That state between resolve and reject where a response hasn’t been received is pending state. In short, there are 3 states to a promise:
+
+    pending: awaiting promise response
+    resolve : promise has successfully returned
+    reject: failure occurred
+
+
+
+_BRON:[1] https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Promise_
+_[2] https://codeburst.io/javascript-promises-explained-with-simple-real-life-analogies-dd6908092138_
