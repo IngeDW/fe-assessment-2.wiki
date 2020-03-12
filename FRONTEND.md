@@ -183,6 +183,30 @@ const censor = words => {
 ```
 _Bron: https://medium.com/javascript-scene/higher-order-functions-composing-software-5365cf2cbe99_
 
+Je hebt een outer en innerfunction.
+
+```javascript
+function greaterThen(number){
+    return innerNumber => number > innerNumber
+
+
+}
+greaterThen10 = greaterThen(10);
+greaterThen20 = greaterThen(20);
+
+console.log(greaterThten10(12));
+//true
+
+
+
+var user = { preverence: 32}
+
+greaterThen20(user.preverence);
+//true
+
+```
+
+
 
 ## Looping
 The statements for loops provided in JavaScript are:
@@ -200,7 +224,8 @@ do {
 *    labeled statement
 *    break statement
 *    continue statement
-*    for...in statement
-*    for...of statement
+*    for...in statement -> loop door de keys van een object
+*    for...of statement -> loop door de values van een object
 
 _Bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration_
+
