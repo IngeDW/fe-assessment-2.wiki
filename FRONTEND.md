@@ -15,7 +15,16 @@ Oftwel, wanneer je begint met het maken van een app/site, dan begin je eerst met
 
 ## Scope 
 
+Scope has to do with the the visibility of variables. In JavaScript, scope is achieved through the use of functions. When you use the keyword “var” inside of a function, the variable that you are initializing is private to the function, and cannot be seen outside of that function. But if there are functions inside of this function, then those “inner” functions can “see” that variable, and that variable is said to be “in-scope”. Functions can “see” variables that are declared inside of them. They can also “see” any that are declared outside of them, but never those declared inside of functions that are nested in that function. This is scope in JavaScript.
+_BRON: https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/_
+
 ## Context 
+
+Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
+Scope refers to the visibility of variables, and content refers to the object to which a function belongs.
+
+For example, inside of a function, when you say: “this.accoutNumber”, you are referring to the property “accoutNumber”, that belongs to the object to which that function belongs. If the object “foo” has a method called “bar”, when the JavaScript keyword “this” is used inside of “bar”, it refers to “foo”. If the function “bar” were executed in the global scope, then “this” refers to the window object (except in strict mode). It is important to keep in mind that by using the JavaScript call() or apply() methods, you can alter the context within which a function is executed. This, in-turn, changes the meaning of “this” inside of that function when it is executed.
+_BRON: https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/_
 
 ## Hoisting
 
@@ -153,3 +162,45 @@ const loadImage = url => {
 
 _BRON:[1] https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Promise_
 _[2] https://codeburst.io/javascript-promises-explained-with-simple-real-life-analogies-dd6908092138_
+
+
+## Higher order functions
+
+A higher order function is a function that takes a function as an argument, or returns a function. Higher order function is in contrast to first order functions, which don’t take a function as an argument or return a function as output.
+
+Earlier we saw examples of .map() and .filter(). Both of them take a function as an argument. They're both higher order functions.
+
+```javascript
+const censor = words => {
+  const filtered = [];
+  for (let i = 0, { length } = words; i < length; i++) {
+    const word = words[i];
+    if (word.length !== 4) filtered.push(word);
+  }
+  return filtered;
+};censor(['oops', 'gasp', 'shout', 'sun']);
+// [ 'shout', 'sun' ]
+```
+_Bron: https://medium.com/javascript-scene/higher-order-functions-composing-software-5365cf2cbe99_
+
+
+## Looping
+The statements for loops provided in JavaScript are:
+
+*    for statement
+*    do...while statement:
+```javascript
+
+do {
+  i = i + 1;
+  result = result + i;
+} while (i < 5);
+```
+*    while statement
+*    labeled statement
+*    break statement
+*    continue statement
+*    for...in statement
+*    for...of statement
+
+_Bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration_
