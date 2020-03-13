@@ -85,3 +85,20 @@ Syntax:
 EJS kan JavaScript gebruiken in HTML
 Syntax:
 <% JS %>
+
+## WEEK 5
+
+### Sessions
+
+Is beetje hetzelfde als cookies. De server slaat de cookies op bij de client (producten in winkelmandje bijv.). 
+Zodat je niet steeds hoeft te inloggen. Je logt in -> server zeg je bent ingelogd -> stuurt cookie terug naar client en weer terug? 
+
+`npm install express-session`
+`SESSION_SECRET=ILIKECATS`
+
+```javascript
+app.use(session({
+  secret: process.env.session_secret
+}))
+```
+
