@@ -75,6 +75,7 @@ text/html (type en subtype)\
 
 Static bestanden in een static map! (html,css,img)
 
+# WEEK 4
 
 ### Templating 
 
@@ -86,7 +87,7 @@ EJS kan JavaScript gebruiken in HTML
 Syntax:
 <% JS %>
 
-## WEEK 5
+# WEEK 5
 
 ### Sessions
 
