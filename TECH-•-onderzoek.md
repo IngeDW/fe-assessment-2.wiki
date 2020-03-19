@@ -22,9 +22,21 @@ Bron: Klasgenoten
 Bron: https://www.geeksforgeeks.org/coding-standards-and-guidelines/
 
 # Template engine
-Met ons team gaan we EJS gebruiken. Dit doen we zodat we allemaal op 1 lijn liggen. Verder gebruiken we EJS omdat de syntax gemakkelijk is en de docent dit aanraden.
+Met ons team gaan we EJS (Embedded JavaScript templating) gebruiken. Dit doen we zodat we allemaal op 1 lijn liggen. Verder gebruiken we EJS omdat de syntax gemakkelijk is en de docent dit aanraden.
 
-Bron: https://ejs.co/
+![Schermafbeelding 2020-03-19 om 13 50 22](https://user-images.githubusercontent.com/58260360/77069385-a03e7b80-69e8-11ea-8eab-a2c061d97be5.png)
+
+### EJS features
+* Fast compilation and rendering
+* Simple template tags: <% %>
+* Custom delimiters (e.g., use <? ?> instead of <% %>)
+* Includes
+* Both server JS and browser support
+* Static caching of intermediate JavaScript
+* Static caching of templates
+* Complies with the Express view system
+
+Documentatie: https://ejs.co/
 
 # NPM packages
 
