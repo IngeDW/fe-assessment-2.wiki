@@ -40,7 +40,24 @@ Documentatie: https://ejs.co/
 
 # NPM packages
 
-### Avatar
+## Eslint
+
+ESLint is een opensource-hulpprogramma voor JavaScript-linting, oorspronkelijk gemaakt door Nicholas C. Zakas in juni 2013. Code-linting is een soort statische analyse die vaak wordt gebruikt om problematische patronen of code te vinden die niet aan bepaalde stijlrichtlijnen voldoet. Er zijn codelinters voor de meeste programmeertalen en compilers nemen soms linting op in het compilatieproces.
+
+JavaScript, dat een dynamische en losjes getypte taal is, is vooral vatbaar voor fouten van ontwikkelaars. Zonder het voordeel van een compilatieproces, wordt JavaScript-code meestal uitgevoerd om syntaxis of andere fouten te vinden. Linting-tools zoals ESLint stellen ontwikkelaars in staat problemen met hun JavaScript-code te ontdekken zonder deze uit te voeren.
+
+De belangrijkste reden waarom ESLint is gemaakt, was om ontwikkelaars in staat te stellen hun eigen pluisregels te maken. ESLint is ontworpen om alle regels volledig inplugbaar te hebben. De standaardregels zijn geschreven zoals alle regels voor plug-ins zouden zijn. Ze kunnen allemaal hetzelfde patroon volgen, zowel voor de regels zelf als voor tests. Hoewel ESLint met een aantal ingebouwde regels wordt geleverd om het vanaf het begin nuttig te maken, kunt u op elk moment dynamisch regels laden.
+
+ESLint is geschreven met Node.js om een ​​snelle runtime-omgeving en eenvoudige installatie via npm te bieden.
+
+#### Hoe te installeren?
+Volg documentatie: https://eslint.org/docs/user-guide/getting-started
+
+#### Rules
+Zie: https://eslint.org/docs/rules/
+
+
+## Avatar
 Avatar is a JavaScript library for showing Gravatars or generating user avatars.
 
 `npm i avatar-initials`
@@ -58,13 +75,3 @@ This example will render an avatar with my initials "MC" as the image.
 ![Schermafbeelding 2020-03-13 om 11 30 55](https://user-images.githubusercontent.com/58260360/76613293-260c8380-651e-11ea-96d4-32d7546b422f.png)
 
 Bron: https://www.npmjs.com/package/avatar-initials
-
-
-# Welke linter gekozen
-Eslint
-
-#### Hoe te installeren?
-Volg documentatie: https://eslint.org/docs/user-guide/getting-started
-
-#### Rules
-Zie: https://eslint.org/docs/rules/
