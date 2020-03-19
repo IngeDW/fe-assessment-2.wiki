@@ -50,12 +50,13 @@ De belangrijkste reden waarom ESLint is gemaakt, was om ontwikkelaars in staat t
 
 ESLint is geschreven met Node.js om een ​​snelle runtime-omgeving en eenvoudige installatie via npm te bieden.
 
+Bron:https://eslint.org/docs/about/
+
 #### Hoe te installeren?
 Volg documentatie: https://eslint.org/docs/user-guide/getting-started
 
 #### Rules
 Zie: https://eslint.org/docs/rules/
-
 
 ## Avatar
 Avatar is a JavaScript library for showing Gravatars or generating user avatars.
@@ -73,5 +74,7 @@ const avatar = new Avatar(document.getElementById('avatar'), {
 This example will render an avatar with my initials "MC" as the image.
 
 ![Schermafbeelding 2020-03-13 om 11 30 55](https://user-images.githubusercontent.com/58260360/76613293-260c8380-651e-11ea-96d4-32d7546b422f.png)
+
+Deze package heb ik niet geïnstaleerd, omdat ik toch op een datingsite de mensen wil aanmoedigen om een echte profielfoto toe te voegen. 
 
 Bron: https://www.npmjs.com/package/avatar-initials
