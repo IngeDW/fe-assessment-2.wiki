@@ -53,6 +53,7 @@ Verdeel formulier in stappen(progressive disclosure). Form validation.
 * Place
 * Age
 * Foto
+* Submit knop
 
 ### Should have
 
@@ -61,8 +62,8 @@ Verdeel formulier in stappen(progressive disclosure). Form validation.
 
 ### Could have:
 
-Foto bewerken en 'croppen'
+* Foto bewerken en'croppen'
 
 ### Would have
 
-Iets om je eigen profiel te laten opvallen, filters of betaalde functie bijv. om je profiel vaker te laten bekijken door anderen.
+* Iets om je eigen profiel te laten opvallen, filters of betaalde functie bijv. om je profiel vaker te laten bekijken door anderen.
