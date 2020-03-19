@@ -1,4 +1,4 @@
-# Welke code editor
+# Code editor
 Ik heb gekozen om Atom te gebruiken voor mijn project. Atom en VScode leken erg op elkaar qua features en snelheid, maar Atom was qua lay-out voor mij makkelijker te begrijpen. Voor mij was dat een belangrijk punt, aangezien Tech al vrij 'overwhelming' is.
 
 Bron: https://areknawo.com/vs-code-vs-atom-how-to-decide/
@@ -61,4 +61,10 @@ Bron: https://www.npmjs.com/package/avatar-initials
 
 
 # Welke linter gekozen
-eslint
+Eslint
+
+#### Hoe te installeren?
+Volg documentatie: https://eslint.org/docs/user-guide/getting-started
+
+#### Rules
+Zie: https://eslint.org/docs/rules/
