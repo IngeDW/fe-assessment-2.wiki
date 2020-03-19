@@ -42,3 +42,27 @@ Css zet labels boven de input. Denk aan proximity, consistentie.. (de gestalt pr
 Verdeel formulier in stappen(progressive disclosure). Form validation.
 
 <img src="https://images.template.net/wp-content/uploads/2016/03/13080636/Multi-Step-Signup-Form-With-CSS3-and-jQuery11.jpg" weigth="200">
+
+# MOSCOW
+
+
+### Must-haves
+
+* Username
+* Gender
+* Place
+* Age
+* Foto
+
+### Should have
+
+* Biografie
+* Interesses
+
+### Could have:
+
+Foto bewerken en 'croppen'
+
+### Would have
+
+Iets om je eigen profiel te laten opvallen, filters of betaalde functie bijv. om je profiel vaker te laten bekijken door anderen.
