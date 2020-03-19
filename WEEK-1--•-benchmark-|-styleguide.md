@@ -1,4 +1,4 @@
-## Benchmark onderzoek
+# Benchmark onderzoek
 
 #### Tinder
 **Wat zegt de playstore:** Vind vrienden, dates, relaties en alles ertussenin. Tinder is makkelijk en leuk: swipe naar rechts als je iemand leuk vindt of naar links als je iemand wilt overslaan. Je hebt alleen een match als beide elkaar leuk vinden. Upgrade naar Tinder Plus om iemand een tweede kans te geven, ongelimiteerd te 'liken' en 1 boost per maand ontvangen om je profiel 30 minuten als eerste te laten weergeven in jouw omgeving en extra super likes om je van anderen te onderscheiden. Uitgebracht op 15 juli 2013.
@@ -15,26 +15,8 @@
 #### Lexa
 **Wat zegt de playstore:** Ontmoet serieuze singles die klaar zijn voor echte verhalen! Zoek, swipe en vind lokale singles op Lexa, de Nederlandse datingapp. Duizenden serieuze Nederlandse singles vertrouwen op Lexa om mensen te vinden met eigenschappen die zij belangrijk vinden. Begin meteen met daten en berichten sturen. Bezoek onze Lexa-events voor singles. Bekijk profielen op basis van jouw criteria. Uitgebracht op 22 december 2011.
 
- 
-### Functies in de datingapps
-* Sommige mensen vinden het leuk om vragen te beantwoorden om betere matches te krijgen
-* Mensen prefereren mobiele apps over desktop daten
-* Maar 22% komt tot een serieuze date
-* This or That vragen in een chat met iemand
-* Is de doelgroep meer geïnteresseerd in het innerlijk(studie, interesses) of het uiterlijk?
-* Een account bevat 2 of meer foto's, naam, leeftijd, woonomgeving, werk/opleiding, interesses, wat zoek je in iemand?
-* Chatten met matches (praten, foto's delen, smileys sturen, geluidsfragmenten/video's/gif's, date afspreken)
-* Chat verwijderen
-* Blokkeren van personen
-* Rapporteren van ongepast gedrag 
-
-Bron: MeasuringU: The UX of Dating Websites & Apps. (z.d.). 
-Geraadpleegd op 12 februari 2020, van https://measuringu.com/dating-ux/
-
-
-
 ***
-## Styleguide
+# Styleguide andere datingsites
 
 #### Tinder
 <img src="https://www.androidplanet.nl/wp-content/uploads/2016/07/tinder-social.jpg" height="200">
@@ -69,3 +51,32 @@ Conclusie: Bruin met rode kleurenpallet.
 <img src="https://lh3.googleusercontent.com/Sv5ta-rLCVuVa2E-bpwuNwB4A5bp0turA2wVEJGn48n7ygdHLHeWyesdD-ZM0B7FzG_8=h900-rw" height="200">
 
 Conclusie: Vind mensen die je voorbij loopt. 
+
+***
+
+# Inzichten uit onderzoek
+Tot mijn verbazing hebben veel datingsites niet de kleur rood/roze gebruik, maar wordt blauwe vaker gekozen. Dit om waarschijnlijk een professionelere indruk te geven. Mensen willen een klik hebben door dezelfde dingen leuk te vinden. Verder willen mensen de mogelijkheid hebben om mensen te verwijderen en blokkeren, omdat er toch nog veel ongepast gedrag plaats vind.
+
+### Functies in de bestaande datingapps
+* Sommige mensen vinden het leuk om vragen te beantwoorden om betere matches te krijgen
+* Mensen prefereren mobiele apps over desktop daten
+* Maar 22% komt tot een serieuze date
+* This or That vragen in een chat met iemand
+* Is de doelgroep meer geïnteresseerd in het innerlijk(studie, interesses) of het uiterlijk?
+* Een account bevat 2 of meer foto's, naam, leeftijd, woonomgeving, werk/opleiding, interesses, wat zoek je in iemand?
+* Chatten met matches (praten, foto's delen, smileys sturen, geluidsfragmenten/video's/gif's, date afspreken)
+* Chat verwijderen
+* Blokkeren van personen
+* Rapporteren van ongepast gedrag 
+
+Bron: MeasuringU: The UX of Dating Websites & Apps. (z.d.). 
+Geraadpleegd op 12 februari 2020, van https://measuringu.com/dating-ux/
+
+***
+
+# Styleguide voor mijn project
+
+In mijn styleguide heb ik vooral de frisse kleuren laten terugkomen uit mijn onderzoek, zoals de blauwe kleur. Hier heb ik nog een dominante rood/roze bijgezet die in de afbeeldingen kunnen terugkomen. Verder gebruik ik een groene kleur voor vinkjes en correct ingevulde invoervelden. De donkerblauwe kleur is voor tekst en headers en de lichtgrijze kleur voor invoervelden.
+
+
+![styleguide-project-tech](https://user-images.githubusercontent.com/58260360/77066891-463bb700-69e4-11ea-9fc7-2b1b3b330063.png)
