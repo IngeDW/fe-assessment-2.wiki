@@ -1,6 +1,9 @@
 # Code editor
 Ik heb gekozen om Atom te gebruiken voor mijn project. Atom en VScode leken erg op elkaar qua features en snelheid, maar Atom was qua lay-out voor mij makkelijker te begrijpen. Voor mij was dat een belangrijk punt, aangezien Tech al vrij 'overwhelming' is.
 
+![Schermafbeelding 2020-03-19 om 14 54 01](https://user-images.githubusercontent.com/58260360/77074705-848ba300-69f1-11ea-92f8-55d14abf222c.png)
+
+
 Bron: https://areknawo.com/vs-code-vs-atom-how-to-decide/
 Bron: Klasgenoten
 
