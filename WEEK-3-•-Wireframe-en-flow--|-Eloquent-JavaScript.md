@@ -7,6 +7,7 @@
 # Eloquent JavaScript
 
 ### Chapter 13: JavaScript en de Browser
+Bron: https://eloquentjavascript.net/13_browser.html
 
 A network **protocol** describes a style of communication over a network. The **Hypertext Transfer Protocol (HTTP)** is a protocol for retrieving named resources (chunks of information, such as web pages or pictures).
 
@@ -23,12 +24,12 @@ protocol -> server -> path
 Include JavaScript in html:
 `<script src="code/hello.js"></script>`
 
-
 You can load ES modules (see Chapter 10) in the browser by giving your script tag a type="module" attribute. Such modules can depend on other modules by using URLs relative to themselves as module names in import declarations.
 
 Isolating a programming environment in this way is called **sandboxing**, the idea being that the program is harmlessly playing in a sandbox. But you should imagine this particular kind of sandbox as having a cage of thick steel bars over it so that the programs playing in it can’t actually get out.
 
 ### Chapter 14: Document Opject Model
+Bron: https://eloquentjavascript.net/14_dom.html
 
 We call a data structure a **tree** when it has a branching structure, has no cycles (a node may not contain itself, directly or indirectly), and has a single, well-defined root.
 
