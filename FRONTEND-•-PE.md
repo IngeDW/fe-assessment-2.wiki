@@ -9,14 +9,16 @@ Informatie en basisfunctionaliteit dient beschikbaar te zijn in alle browsers en
 
 Het ontwikkelen van een basisversie zonder toeters en bellen, die optioneel wordt verrijkt, komt ten goede aan de toegankelijkheid en de gebruiksvriendelijkheid van een website. Doordat deze basisversie is gebaseerd op 'gewone' HTML zijn websites die uitgaan van progressive enhancement doorgaans ook beter geoptimaliseerd voor zoekmachines.
 
-_BRON: 
+BRON: 
 Wat is progressive enhancement? (z.d.). Geraadpleegd op 26 maart 2020, van https://www.marketingtermen.nl/begrip/progressive-enhancement
-_
 
 ## Mijn opvatting
 Wanneer je begint met het maken van een app/site, begin je eerst met correcte html. Werkt dit voor de gebruiker? Pas dan de styling in je CSS toe. Is het nog steeds te gebruiken? Ga dan verder met JavaScript.
 
-Wanneer mensen geen JavaScript kunnen uitvoeren in de browser en misschien zelfs geen CSS, dan moet je site het nog steeds kunnen doen! Met de basis van HTML kan de gebruiker namelijk nog steeds een formulier invullen en dingen opvragen. Het is belangrijk dat we ook denken aan deze mensen zodat je site optimaal kan worden gebruikt. Ook verouderde browsers moeten je site kunnen ondersteunen. Twijfel je of iets werkt of wil je weten in welke browsers je iets kan gebruiken? Check dit op: https://caniuse.com/.
+Wanneer mensen geen JavaScript kunnen uitvoeren in de browser en misschien zelfs geen CSS, dan moet je site het nog steeds kunnen doen! Met de basis van HTML kan de gebruiker namelijk nog steeds een formulier invullen en dingen opvragen. Het is belangrijk dat we ook denken aan deze mensen zodat je site optimaal kan worden gebruikt. Ook verouderde browsers moeten je site kunnen ondersteunen. Twijfel je of iets werkt of wil je weten in welke browsers je iets kan gebruiken? Check dit op: https://caniuse.com/:
+
+![caniuse](https://user-images.githubusercontent.com/58260360/77660389-8b7a5e80-6f79-11ea-98fd-f21109a983f7.png)
+
 
 
 ## HTML
@@ -26,9 +28,12 @@ Om het in HTML soepel te laten werken, wilde ik wanneer je op de knop drukt om j
 In deze afbeelding is de bovenkant van mijn html pagina te zien. Wanneer je op de knop drukt om een profiel aan te maken, scroll je automatisch naar het formulier. Dit doe ik door de knop te linken met het id van het formulier:
 
 ```html
-<a href="#scrollToForm" > Maak een profiel aan</a>
-<legend id='scrollToForm'>Meld je aan</legend>
+<a href='#scrollToForm'> Maak een profiel aan </a>
+<legend id='scrollToForm'> Meld je aan </legend>
 ```
+
+De afbeelding van het blauwe kruis gebruik ik om het formulier in CSS weg te klikken. Dit is iets waar je in HTMl even over heen kunt kijken en dus geen doen heeft.
+
 ![wiki-PE-scroll](https://user-images.githubusercontent.com/58260360/77658447-02622800-6f77-11ea-8625-e0f1f03a1d51.png)
 
 
@@ -36,7 +41,7 @@ In deze afbeelding is de bovenkant van mijn html pagina te zien. Wanneer je op d
 In het formulier gebruik ik **required** om aan te geven dat een veld moet worden ingevuld.
 
 ```html
-<label from='email'>E-mail</label>
+<label from='email'> E-mail </label>
 <input id='email' type="email" required>
 ```
 
