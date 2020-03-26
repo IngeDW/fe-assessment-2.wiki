@@ -20,6 +20,7 @@ Wanneer mensen geen JavaScript kunnen uitvoeren in de browser en misschien zelfs
 
 
 ## HTML
+### Scroll naar het formulier
 Om het in HTML soepel te laten werken, wilde ik wanneer je op de knop drukt om je profiel aan te maken, je naar het form toe scrollt.
 
 In deze afbeelding is de bovenkant van mijn html pagina te zien. Wanneer je op de knop drukt om een profiel aan te maken, scroll je automatisch naar het formulier. Dit doe ik door de knop te linken met het id van het formulier:
@@ -31,7 +32,7 @@ In deze afbeelding is de bovenkant van mijn html pagina te zien. Wanneer je op d
 ![wiki-PE-scroll](https://user-images.githubusercontent.com/58260360/77658447-02622800-6f77-11ea-8625-e0f1f03a1d51.png)
 
 
-### Form
+### Required
 In het formulier gebruik ik **required** om aan te geven dat een veld moet worden ingevuld.
 
 ```html
@@ -39,9 +40,8 @@ In het formulier gebruik ik **required** om aan te geven dat een veld moet worde
 <input id='email' type="email" required>
 ```
 
-
-
-
 ## HTML + CSS
+Met CSS ga ik de styling doen voor de app. Dit zorgt voor een fijne UI/UX met knoppen die aantrekkelijk zijn en een form met een progressiebar!
 
 ### HTML + CSS + JS
+Met JavaScript ga ik de UX nog meer verbeteren. De knop 'maak profiel aan' gaat er met JS voor zorgen dat de intro tekst weggaat en het formulier tevoorschijn komt. 
