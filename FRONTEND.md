@@ -1,4 +1,4 @@
-## Progressive Enhancement
+# Progressive Enhancement
 
 Progressive enhancement is een principe binnen webontwikkeling dat er voor zorgt dat websites en webapplicaties die moderne technologieën gebruiken toch zullen werken in browsers waarin deze functies niet worden ondersteund.
 
@@ -10,8 +10,9 @@ Het ontwikkelen van een basisversie zonder toeters en bellen, die optioneel word
 
 _BRON: https://www.marketingtermen.nl/begrip/progressive-enhancement_
 
-Oftwel, wanneer je begint met het maken van een app/site, dan begin je eerst met correcte html, daarna pas je de css toe en wanneer deze werken, ga je je richten op js en daarna de backend.
+Oftwel, wanneer je begint met het maken van een app/site, dan begin je eerst met correcte html, daarna pas je de css toe en wanneer deze werken, ga je je richten op js en daarna de backend. Wanneer mensen geen JavaScript kunnen uitvoeren in de browser en misschien zelfs geen css, dan moet je site het nog steeds kunnen doen! Met de basis HTML kan de gebruiker namelijk nog steeds een formulier invullen en dingen opvragen. Het is belangrijk dat we ook denken aan deze mensen zodat je site optimaal kan worden gebruikt. Ook meerdere browsers moeten je site kunnen ondersteunen. Dit kan je checken op: https://caniuse.com/.
 
+Om het in HTML soepel te laten werken, wilde ik wanneer je op de knop drukt om je profiel aan te maken, je naar het form toe scrollt. (zie voorbeeld)
 
 ## Scope 
 
