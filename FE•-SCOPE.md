@@ -84,6 +84,7 @@ function anotherFunction() {
 
 ### Block scope
 Statements in een blok (zoals if/else statements en loops) maken geen lokale scope aan. Variabelen die binnen een blok zijn gedefinieerd, blijven binnen het bereik waarin ze al waren.
+Let wel op. In tegenstelling tot het var keyword, let en const zullen wel lokaal gescoped worden in een blok! Gebruik daarom altijd let en const zodat er geen verwarring ontstaat.
 
 
 ### Bronvermelding
