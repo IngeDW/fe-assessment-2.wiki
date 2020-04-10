@@ -1,20 +1,22 @@
+### Uitleg
 Context is gerelateerd aan objecten.
 
 ### Voorbeeld
 
 ```js
-// Show context
 const profile = {
     name: 'Inge',
     age: 22,
     place: 'Egmond',
     message: function(){
-        return this.name + ' is ' + this.age + ' years old and lives in ' + this.place + '.';
+        return `${this.name} is ${this.age} years old and lives in ${this.place}!`;
     },
 };
 
 console.log(profile.message());
 ```
+In dit voorbeeld gebruik ik ook Template literals, dat zijn strings met daar binnengesloten een expressie `${this.place}`. In vergelijk met `return this.name + ' is ' + this.age + ' years old and lives in ' + this.place + '.';` scheelt het veel tekens en voorkom je mogelijke syntax en spatie fouten.
+
 
 Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs. Scope refers to the visibility of variables, and content refers to the object to which a function belongs.
 
