@@ -66,6 +66,7 @@ Variabelen die zijn gedefinieerd binnen een functie zijn lokaal gedefinieerd/loc
 
 ```js
 // Global Scope
+
 function someFunction() {
     // Local Scope #1
     function someOtherFunction() {
@@ -73,11 +74,12 @@ function someFunction() {
     }
 }
 
-
 // Global Scope
+
 function anotherFunction() {
     // Local Scope #3
 }
+
 // Global Scope
 ```
 
