@@ -27,5 +27,20 @@ buttonIntro.addEventListener('click', function(){
 
 In dit voorbeeld zet ik eerst de variabelen vast. Hierdoor kan ik ze zowel in een functie gebruiken als los (zoals bij het positioneren van het formulier).
 
+### Fout voorbeeld
+```js
+profileForm.classList.add('weg');
+
+buttonIntro.addEventListener('click', function(){
+    const introduction = document.querySelector('[data-introduction]');
+    const buttonIntro = document.querySelector('[href="#scrollToForm"]');
+    const profileForm = document.querySelector('[data-profileForm]');
+    event.preventDefault();                                     
+    profileForm.classList.toggle('tevoorschijn');            
+    introduction.classList.add('wegIntro');                 
+});
+```
+Dit voorbeeld is dus fout, omdat je de variablen in de functie hebt gedeclareerd, maar de `profileForm` ook daar buiten wilt gebruiken.
+
 ### Bronvermelding
 * What is the difference between scope and context in JavaScript. (2018, 28 februari). Geraadpleegd op 1 april 2020, van https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
