@@ -14,7 +14,7 @@ const profile = {
     },
 };
 
-console.log(profile.message());
+console.log(profile.message()); // logs 'Inge is 22 years old and lives in Egmond.'
 ```
 In dit voorbeeld gebruik ik ook Template literals, dat zijn strings met daar binnengesloten een expressie `${this.place}`. In vergelijk met `return this.name + ' is ' + this.age + ' years old and lives in ' + this.place + '.';` scheelt het veel tekens en voorkom je mogelijke syntax en spatie fouten.
 
