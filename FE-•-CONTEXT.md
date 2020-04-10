@@ -16,3 +16,9 @@ const profile = {
 console.log(profile.message());
 ```
 In dit voorbeeld gebruik ik ook Template literals, dat zijn strings met daar binnengesloten een expressie `${this.place}`. In vergelijk met `return this.name + ' is ' + this.age + ' years old and lives in ' + this.place + '.';` scheelt het veel tekens en voorkom je mogelijke syntax en spatie fouten.
+
+## Bronvermelding
+
+* What is the difference between scope and context in JavaScript. (2018, 28 februari). Geraadpleegd op 1 april 2020, van https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+* Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 10 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
+
