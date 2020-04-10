@@ -40,7 +40,45 @@ buttonIntro.addEventListener('click', function(){
     introduction.classList.add('wegIntro');                 
 });
 ```
-Dit voorbeeld is dus fout, omdat je de variablen in de functie hebt gedeclareerd, maar de `profileForm` ook daar buiten wilt gebruiken.
+Dit voorbeeld is dus fout, omdat je de variabelen in de functie hebt gedeclareerd, maar de `profileForm` ook daar buiten wilt gebruiken.
+
+### Global Scope
+Wanneer je een JavaScript document begint, zit je in de global scope; de globale afdeling waar alle code inzit. Variabelen in de globale scope kunnen overal in de code worden gebruikt en aangeroepen. Het volgende voorbeeld laat de werking van globale scope zien.
+
+```js
+const name = 'Inge';
+
+function logName() {
+    console.log(name);
+}
+
+console.log(name); // logs 'Inge'
+logName(); // logs 'Inge'
+```
+Omdat de variabele name in de globale scope is gedefinieerd, is die ook in een functie te gebruiken.
+
+### Local scope
+Variabelen die zijn gedefinieerd binnen een functie zijn lokaal gedefinieerd/local scope (Ahmed , 2017). Het volgende voorbeeld laat dat duidelijk zien:
+
+```js
+// Global Scope
+function someFunction() {
+    // Local Scope #1
+    function someOtherFunction() {
+        // Local Scope #2
+    }
+}
+
+// Global Scope
+function anotherFunction() {
+    // Local Scope #3
+}
+// Global Scope
+```
+
+### Block scope
+Statements in een blok (zoals if/else statements en loops) maken geen lokale scope aan. Variabelen die binnen een blok zijn gedefinieerd, blijven binnen het bereik waarin ze al waren.
 
 ### Bronvermelding
 * What is the difference between scope and context in JavaScript. (2018, 28 februari). Geraadpleegd op 1 april 2020, van https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+* Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 10 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
