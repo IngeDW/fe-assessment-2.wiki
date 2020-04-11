@@ -31,4 +31,4 @@ greet()(); // logs 'Hi Hammad'
 ```
 
 ### Bronvermelding
-* Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 10 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
+* Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
