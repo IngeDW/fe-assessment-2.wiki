@@ -27,7 +27,7 @@ greetLetter(); // logs 'Hi Inge'
 Wel kan je de geretourneerde waarde van de functie zien door twee parentheses()() te gebruiken, zoals in het volgende voorbeeld:
 
 ```js
-greet()(); // logs 'Hi Hammad'
+greet()(); // logs 'Hi Inge'
 ```
 
 ### Bronvermelding
