@@ -6,3 +6,6 @@ Hi, ik ben Inge en dit is mijn wiki van blok Tech; het derde blok van jaar 2 CMD
 
 ### Team werk
 Mijn team project doe ik samen met Marvin en Jade. De datingsite heet Blush en is te vinden op: https://github.com/MarvinMichel/blush
+
+### Reflectie
+Over het algemeen vond ik dit blok erg interessant. Wel merk ik dat ik toch veel moeite heb met het begrijpen van sommige concepten en daardoor toch wel het nodige stress heb ervaren. Toch ben ik er blij dat ik dit gedaan heb en dat ik weet hoe het allemaal in elkaar steekt. Misschien dat ik volgend jaar wel de web kant op ga, maar dat weet ik nog niet zeker!
