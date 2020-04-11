@@ -47,3 +47,4 @@ Kortom, closures zijn dus functions die variabelen en argumenten van buitenaf he
 ### Bronvermelding
 * Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
 * Techsith. (2015). Javascript Closure tutorial ( Closures Explained ) [Videobestand]. Geraadpleegd op 10 april, van https://www.youtube.com/watch?v=71AtaJpJHw0
+* The Coding Train. (2015). 9.6: JavaScript Closure - p5.js Tutorial [Videobestand]. Geraadpleegd op 11 april, van https://www.youtube.com/watch?v=-jysK0nlz7A
