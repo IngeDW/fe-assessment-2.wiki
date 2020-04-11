@@ -1,4 +1,7 @@
 ## Uitleg
+Hoisting (takelen of hijsen) in JavaScript betekend dat functies en variabelen in de code naar boven worden gehesen. Deze declaraties worden aan het begin van de globale scope geplaatst of van hun huidige functie. Wat betekend dit? Dit betekend dat we functies en variabelen al kunnen gebruiken voordat ze überhaupt gedeclareerd zijn. Dit kan risicovol zijn en verwarring opleveren. Ik vind het sowieso verstandig om altijd je variabelen bovenin de code op te slaan, dan zie je gelijk welke je kan gebruiken en welke er missen. Zo zul je ook niet snel een variabele overschrijven!
+
+Hoisting gebeurd niet bij function expressions!! Dit is fijn omdat er dan geen chaos ontstaat.
 
 ## Voorbeeld
 ```js
@@ -20,14 +23,5 @@ function hoisted() {
 ```
 
 ## Bronvermelding
-
-
-
-
-Functies en variabelen zijn hoisted (letterlijk: "getakeld" of "omhoog gehesen") in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
-
-Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
-
-Bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
-
-Hoisting gebeurd niet bij function expressions!! Dit is fijn omdat er dan geen chaos ontstaat.
+* Hoisting. (2019, 23 maart). Geraadpleegd op 11 april 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+* Wakio, M. (2017, 18 januari). Understanding Hoisting in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-hoisting-in-javascript
