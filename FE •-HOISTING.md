@@ -52,8 +52,9 @@ profile = {
 };
 ```
 ## Var, let en const
-Het vorige voorbeeld laat zien dat je in plaats van het keyword `var`, de keywords `const` en `let` gebruikt, want die properties kan je niet aanpassen en zo blijft je code duidelijk en logisch.
+In het vorige voorbeeld gebruik ik var, omdat je die later in je code nog kan aanpassen. Om fouten te voorkomen zou het handiger zijn als je die niet meer kan aanpassen! Daarom gebruik je in ES6 in plaats van het keyword `var`, de keywords `const` en `let`. Const is een constante en kan je niet meer herschrijven. Let is wel nog aan te passen. Gebruik deze twee keywords om je code netjes, duidelijk en vooral logisch te houden voor iedereen.
 
 ## Bronvermelding
 * Hoisting. (2019, 23 maart). Geraadpleegd op 11 april 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 * Wakio, M. (2017, 18 januari). Understanding Hoisting in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-hoisting-in-javascript
+* Steele, C. (2018). WTF Is JavaScript Variable Hoisting [Videobestand]. YouTube. Geraadpleegd op 11 april 2020, van https://www.youtube.com/watch?v=j-9_15QBW2s
