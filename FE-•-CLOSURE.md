@@ -42,7 +42,7 @@ let addTo = function(outer){
 console.log(addTo(2)(3));  // logt 5
 ```
 
-Kortom, closures zijn dus functions die variabelen van buitenaf hebben bewaard.
+Kortom, closures zijn dus functions die variabelen en argumenten van buitenaf hebben bewaard.
 
 ### Bronvermelding
 * Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
