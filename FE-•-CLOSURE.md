@@ -30,5 +30,17 @@ Wel kan je de geretourneerde waarde van de functie zien door twee parentheses()(
 greet()(); // logs 'Hi Inge'
 ```
 
+### Voorbeeld eigen code
+```js
+let addTo = function(outer){
+  let add= function(inner){
+    return outer + inner;
+  };
+  return add;
+};
+
+console.log(addTo(2)(3));  // logt 5
+```
+
 ### Bronvermelding
 * Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
