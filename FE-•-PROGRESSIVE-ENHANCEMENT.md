@@ -69,17 +69,12 @@ De afbeelding van het blauwe kruis gebruik ik om het formulier in CSS weg te kli
 ![html](https://user-images.githubusercontent.com/58260360/79067965-a102be80-7cc3-11ea-8311-0358d93ee1e6.png)
 ![html – 2](https://user-images.githubusercontent.com/58260360/79067963-a06a2800-7cc3-11ea-8fd7-f1d24fbd643b.png)
 
-
-
-### Required
-In het formulier gebruik ik **required** om aan te geven dat een veld moet worden ingevuld.
+In het formulier gebruik ik **required** om aan te geven dat een veld moet worden ingevuld. Dit wordt dus niet gedaan met JavaScript maar in de basis van HTML.
 
 ```html
 <label from='email'> E-mail </label>
 <input id='email' type="email" required>
 ```
-
-
 
 
 # BRONNEN: 
