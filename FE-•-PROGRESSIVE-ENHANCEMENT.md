@@ -49,9 +49,10 @@ Wanneer alle componenten werken, ziet de gebruiker een intro tekst met een knop 
 ![html-css-js –2](https://user-images.githubusercontent.com/58260360/79067967-a2cc8200-7cc3-11ea-9e4a-48e9a3e75c54.png)
 
 ## HTML en CSS (zonder JS)
-Met CSS ga ik de styling doen voor de app. Dit zorgt voor een fijne UI/UX met knoppen die aantrekkelijk zijn en een formulier met een progressie bar! De CSS manipuleer ik met JavaScript dus wanneer de JavaScript uit staat moest ik aanpassingen doen om het nog steeds te laten doen werken. De intro tekst en het formulier overlapten elkaar namelijk. Ik heb er voor gekozen om het formulier meer naar beneden te positioneren. Klik op de knop 'maak profiel aan' waardoor de browser naar beneden scrolt naar het formulier.
+Met CSS doe ik de styling voor de app. Dit zorgt voor een fijne UI/UX met knoppen die aantrekkelijk zijn en een formulier met een progressie bar! De progressie bar gebruikt geen JavaScript en is dus heel toegankelijk. De CSS manipuleer ik met JavaScript dus wanneer de JavaScript uit staat moest ik aanpassingen doen om het nog steeds te laten doen werken. De intro tekst en het formulier overlapten elkaar namelijk. Ik heb er voor gekozen om het formulier meer naar beneden te positioneren. Klik op de knop 'maak profiel aan' waardoor de browser naar beneden scrolt naar het formulier.
 
 ![html-css](https://user-images.githubusercontent.com/58260360/79067966-a19b5500-7cc3-11ea-80e9-bd252872573b.png)
+
 
 
 ## HTML (zonder CSS en JS)
