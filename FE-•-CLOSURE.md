@@ -1,7 +1,7 @@
 ### Uitleg
 Wanneer een innerlijke functie toegang probeert te krijgen tot de scope van de buitenste functie creëert hij closure. Closures hebben hun eigen scope, die van hun parent en de global scope. Alle variabelen daarin kan hij zien en gebruiken. Een closure heeft niet alleen toegang tot de variabelen die zijn gedefinieerd in functies erbuiten, maar ook de argumenten van die functie.
 
-### Voorbeeld
+### Voorbeeld 1
 
 Een closure heeft toegang tot de variabelen van zijn buitenste functie, zelfs nadat de functie is `returned`. Hierdoor kan de geretourneerde functie toegang houden tot alle bronnen van de externe functie.
 
@@ -30,7 +30,7 @@ Wel kan je de geretourneerde waarde van de functie zien door twee parentheses()(
 greet()(); // logs 'Hi Inge'
 ```
 
-### Voorbeeld eigen code
+### Voorbeeld 2
 ```js
 let addTo = function(outer){
   let add= function(inner){
