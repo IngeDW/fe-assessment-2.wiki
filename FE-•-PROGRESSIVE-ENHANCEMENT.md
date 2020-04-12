@@ -48,5 +48,9 @@ In het formulier gebruik ik **required** om aan te geven dat een veld moet worde
 ## HTML + CSS
 Met CSS ga ik de styling doen voor de app. Dit zorgt voor een fijne UI/UX met knoppen die aantrekkelijk zijn en een form met een progressiebar!
 
+Omdat ik de css ook heb gemanipuleerd met JavaScript moest ik dit ook werkend krijgen zonder JavaScript. 
+
+Dit heb ik opgelost door de positie van het formulier naar beneden te drukken en door de knop die naar het formulier leidt een scroll ding mee te geven.
+
 ## HTML + CSS + JS
 Met JavaScript ga ik de UX nog meer verbeteren. De knop 'maak profiel aan' gaat er met JS voor zorgen dat de intro tekst weggaat en het formulier tevoorschijn komt. 
