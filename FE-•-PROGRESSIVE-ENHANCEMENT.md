@@ -34,26 +34,41 @@ Wanneer je begint met het maken van een app/site, begin je eerst met correcte ht
 ### Can I Use
 Wanneer mensen geen JavaScript kunnen uitvoeren in de browser en misschien zelfs geen CSS, dan moet je site het nog steeds kunnen doen! Met de basis van HTML kan de gebruiker namelijk nog steeds een formulier invullen en dingen opvragen. Het is belangrijk dat we ook denken aan deze mensen zodat je site optimaal kan worden gebruikt. Ook verouderde browsers moeten je site kunnen ondersteunen. Twijfel je of iets werkt of wil je weten in welke browsers je iets kan gebruiken? Check dit op: https://caniuse.com/:
 
-![caniuse](https://user-images.githubusercontent.com/58260360/77660389-8b7a5e80-6f79-11ea-98fd-f21109a983f7.png)
-
+![caniuse](https://user-images.githubusercontent.com/58260360/79067973-a9f39000-7cc3-11ea-8571-32464ad95fff.png)
 
 
 
 # Toepassing in mijn feature
-## HTML
-### Scroll naar het formulier
-Om het in HTML soepel te laten werken, wilde ik wanneer je op de knop drukt om je profiel aan te maken, je naar het form toe scrollt.
 
-In deze afbeelding is de bovenkant van mijn html pagina te zien. Wanneer je op de knop drukt om een profiel aan te maken, scroll je automatisch naar het formulier. Dit doe ik door de knop te linken met het id van het formulier:
+## HTML, CSS en JS
+
+Wanneer alle componenten werken, ziet de gebruiker een intro tekst met een knop 'maak profiel aan'. Deze knop zorgt er met JavaScript voor dat de intro tekst weggaat en dat het formulier verschijnt. Wanneer de gebruiker op het kruis klikt, gaat het formulier weg en zal de intro tekst weer zichtbaar zijn.
+
+![html-css-js](https://user-images.githubusercontent.com/58260360/79067969-a6600900-7cc3-11ea-93fe-da8fa9fae0ef.png)
+
+![html-css-js –2](https://user-images.githubusercontent.com/58260360/79067967-a2cc8200-7cc3-11ea-9e4a-48e9a3e75c54.png)
+
+## HTML en CSS (zonder JS)
+Met CSS ga ik de styling doen voor de app. Dit zorgt voor een fijne UI/UX met knoppen die aantrekkelijk zijn en een formulier met een progressie bar! De CSS manipuleer ik met JavaScript dus wanneer de JavaScript uit staat moest ik aanpassingen doen om het nog steeds te laten doen werken. De intro tekst en het formulier overlapten elkaar namelijk. Ik heb er voor gekozen om het formulier meer naar beneden te positioneren. Klik op de knop 'maak profiel aan' waardoor de browser naar beneden scrolt naar het formulier.
+
+![html-css](https://user-images.githubusercontent.com/58260360/79067966-a19b5500-7cc3-11ea-80e9-bd252872573b.png)
+
+
+## HTML (zonder CSS en JS)
+Om het in HTML soepel te laten werken, wilde ik wanneer je op de knop drukt om je profiel aan te maken, je naar het formulier toe scrolt.
+
+In deze afbeelding is de bovenkant van mijn html pagina te zien. Wanneer je op de knop drukt om een profiel aan te maken, scrol je automatisch naar het formulier. Dit doe ik door de knop te linken met het id van het formulier:
 
 ```html
 <a href='#scrollToForm'> Maak een profiel aan </a>
 <legend id='scrollToForm'> Meld je aan </legend>
 ```
 
-De afbeelding van het blauwe kruis gebruik ik om het formulier in CSS weg te klikken. Dit is iets waar je in HTMl even over heen kunt kijken en dus geen doen heeft.
+De afbeelding van het blauwe kruis gebruik ik om het formulier in CSS weg te klikken. Dit is iets waar je in HTML even over heen kunt kijken.
 
-![wiki-PE-scroll](https://user-images.githubusercontent.com/58260360/77658447-02622800-6f77-11ea-8625-e0f1f03a1d51.png)
+![html](https://user-images.githubusercontent.com/58260360/79067965-a102be80-7cc3-11ea-8311-0358d93ee1e6.png)
+![html – 2](https://user-images.githubusercontent.com/58260360/79067963-a06a2800-7cc3-11ea-8fd7-f1d24fbd643b.png)
+
 
 
 ### Required
@@ -64,15 +79,7 @@ In het formulier gebruik ik **required** om aan te geven dat een veld moet worde
 <input id='email' type="email" required>
 ```
 
-## HTML + CSS
-Met CSS ga ik de styling doen voor de app. Dit zorgt voor een fijne UI/UX met knoppen die aantrekkelijk zijn en een form met een progressiebar!
 
-Omdat ik de css ook heb gemanipuleerd met JavaScript moest ik dit ook werkend krijgen zonder JavaScript. 
-
-Dit heb ik opgelost door de positie van het formulier naar beneden te drukken en door de knop die naar het formulier leidt een scroll ding mee te geven.
-
-## HTML + CSS + JS
-Met JavaScript ga ik de UX nog meer verbeteren. De knop 'maak profiel aan' gaat er met JS voor zorgen dat de intro tekst weggaat en het formulier tevoorschijn komt. 
 
 
 # BRONNEN: 
