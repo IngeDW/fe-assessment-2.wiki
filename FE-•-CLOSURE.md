@@ -44,6 +44,29 @@ console.log(addTo(2)(3));  // logt 5
 
 Kortom, closures zijn dus functions die variabelen en argumenten van buitenaf hebben bewaard.
 
+### Lexical Scope
+Lexical Scope betekend dat in een geneste groep van functies de innerlijke functies altijd toegang hebben tot de variabelen in hun bovenliggende functies. Dit betekend dat 'child functions' lexical scoped zijn aan de uitvoeringscontext van hun parents. Lexical scope wordt ook wel statische scope genoemd.
+Het volgende voorbeeld komt van de bron _Understanding Scope in JavaScript_(Ahmed, 2017).
+
+```js
+function grandfather() {
+    var name = 'Hammad';
+    // likes is not accessible here
+    function parent() {
+        // name is accessible here
+        // likes is not accessible here
+        function child() {
+            // Innermost level of the scope chain
+            // name is also accessible here
+            var likes = 'Coding';
+        }
+    }
+}
+
+Wat opvalt aan lexical scope is dat het vooruit werkt. Variabelen in parents zijn te zien voor de children, maar de variabelen in children zijn niet te zien voor parents. Hebben variabelen dezelfde naam? Iets wat sowieso niet praktisch is. Dan hebben de bovenste altijd voorrang. 
+
+```
+
 ### Bronvermelding
 * Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
 * Techsith. (2015). Javascript Closure tutorial ( Closures Explained ) [Videobestand]. Geraadpleegd op 10 april, van https://www.youtube.com/watch?v=71AtaJpJHw0
