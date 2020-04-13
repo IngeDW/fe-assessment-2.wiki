@@ -49,8 +49,8 @@ Lexical Scope betekend dat in een geneste groep van functies de innerlijke funct
 Het volgende voorbeeld komt van de bron _Understanding Scope in JavaScript_(Ahmed, 2017).
 
 ```js
-function grandfather() {
-    var name = 'Hammad';
+function familie() {
+    var name = 'Inge';
     // likes is not accessible here
     function parent() {
         // name is accessible here
@@ -62,10 +62,10 @@ function grandfather() {
         }
     }
 }
+```
 
 Wat opvalt aan lexical scope is dat het vooruit werkt. Variabelen in parents zijn te zien voor de children, maar de variabelen in children zijn niet te zien voor parents. Hebben variabelen dezelfde naam? Iets wat sowieso niet praktisch is. Dan hebben de bovenste altijd voorrang. 
 
-```
 
 ### Bronvermelding
 * Ahmed , H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 11 april 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
